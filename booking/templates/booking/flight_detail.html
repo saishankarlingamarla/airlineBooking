@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ flight.flight_number }}</title></head>
+<body>
+<h1>Flight {{ flight.flight_number }}</h1>
+<p>Origin: {{ flight.origin }}</p>
+<p>Destination: {{ flight.destination }}</p>
+<p>Departure: {{ flight.departure_time }}</p>
+<p>Seats available: {{ flight.seats_available }}</p>
+<a href="{% url 'book_flight' flight.id %}">Book Flight</a>
+</body>
+</html>
